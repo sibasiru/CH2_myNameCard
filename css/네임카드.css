@@ -1,0 +1,163 @@
+header {
+  background-color: #e9e7ff;
+  padding: 10px;
+  border-radius: 20px;
+  text-align: left;
+}
+nav {
+  display: grid;
+  grid-template-columns: repeat(7, auto);
+  justify-items: center;
+  gap: 40px;
+  justify-content: center;
+  background-color: #ffffff;
+  border-radius: 30px;
+  padding: 15px;
+}
+nav a {
+  text-decoration: none;
+  color: #25245b;
+  font-weight: 500;
+}
+nav a:hover {
+  background-color: #e9e7ff;
+  color: #7563e8;
+  border-radius: 10px;
+  padding: 5px;
+}
+.profile-title h1 {
+  font-size: 32px;
+  font-weight: 700;
+  color: #25245b;
+  margin: 0;
+}
+
+.profile-title p {
+  font-size: 16px;
+  color: #45445f;
+  margin-top: 8px;
+}
+
+.profile-title mark {
+  background-color: #dcd6ff;
+  color: #6552cb;
+  border-radius: 5px;
+  padding: 2px 6px;
+}
+
+main {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+  max-width: 1000px;
+  margin: 30px auto;
+}
+body {
+  background-color: #f5f4ff;
+  font-family: Arial, Helvetica, sans-serif;
+  color: #45445f;
+  margin: 0;
+  padding: 20px;
+}
+section {
+  border: 1px solid;
+  background-color: #ffffff;
+  border: 1px solid #e8e5f2;
+  box-shadow: 0 4px 15px rgba(37, 36, 91, 0.06);
+  padding: 20px;
+  border-radius: 15px;
+  min-height: 250px;
+}
+
+section h2 {
+  color: #25245b;
+  font-size: 22px;
+  margin-top: 0;
+  margin-bottom: 15px;
+}
+
+section p {
+  color: #45445f;
+  font-size: 15px;
+  line-height: 1.7;
+}
+
+section ul {
+  padding-left: 20px;
+  color: #45445f;
+}
+
+section li {
+  margin-bottom: 8px;
+}
+
+section table {
+  width: 100%;
+}
+
+section table {
+  border-collapse: collapse;
+}
+section th {
+  background-color: #dcd6ff;
+  padding: 10px;
+  border: 1px solid #e0e0e0;
+  text-align: left;
+  vertical-align: middle;
+}
+section td {
+  background-color: #ffffff;
+  padding: 10px;
+  border: 1px solid #e0e0e0;
+  vertical-align: middle;
+}
+#info th {
+  width: 30%;
+}
+
+#info img {
+  border-radius: 15px;
+  width: 200px;
+  height: 200px;
+  object-fit: cover;
+}
+#SIRU video {
+  width: 100%;
+  max-width: 400px;
+  border-radius: 15px;
+  display: block;
+}
+
+#contact a {
+  color: #7563e8;
+  text-decoration: none;
+  font-weight: 500;
+}
+#contact a:hover {
+  text-decoration: underline;
+}
+#guestbook fieldset {
+  border: 1px solid #dcd6ff;
+  border-radius: 12px;
+  padding: 20px;
+}
+#guestbook input,
+select,
+textarea {
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 14px;
+  margin-top: 5px;
+}
+#guestbook button {
+  background-color: #7563e8;
+  color: #ffffff;
+  border: none;
+  border-radius: 8px;
+  padding: 10px 20px;
+  cursor: pointer;
+}
+#guestbook button:hover {
+  background-color: #6552c8;
+}
